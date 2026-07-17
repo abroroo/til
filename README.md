@@ -59,6 +59,9 @@ This repo is inspired by the [@/drecali/til](https://github.com/drecali/til) rep
 * [Recoil and Redux](https://github.com/abroroo/til/blob/main/Recoil/Difference%20between%20Redux%20and%20Recoil.md)
 * [Recoil Selectors](https://github.com/abroroo/til/blob/main/Recoil/How%20Selectors%20work.md)
   
+#### [Weather Dashboard](https://github.com/abroroo/til/tree/main/Weather%20Dashboard)
+* [Urgench weather dashboard (Open-Meteo, vanilla JS/SVG)](https://github.com/abroroo/til/blob/main/Weather%20Dashboard/README.md)
+
 #### [Web Audio API](https://github.com/abroroo/til/blob/main/WebAudioAPI)
 * [Use Web Audio API ](https://github.com/abroroo/til/blob/main/WebAudioAPI/webaAdioAPIintro.md)
 
